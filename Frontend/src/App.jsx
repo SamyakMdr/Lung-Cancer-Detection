@@ -1,13 +1,12 @@
 import React from "react";
-import "./App.css";
+import { BrowserRouter } from "react-router-dom";
+import Layout from "./layouts/Layout";
 
 function App() {
   return (
-    <>
-      <div>
-        <h1 className="underline">lung cancer</h1>
-      </div>
-    </>
+    <BrowserRouter>
+      <Layout />
+    </BrowserRouter>
   );
 }
 
